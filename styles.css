@@ -1,3 +1,4 @@
+/* Generated with Claude (Anthropic, 2026). Reference: Anthropic. (2026). Claude (Sonnet 5.5 version) [Large language model]. https://claude.ai */
 :root {
   --navy: #0A2A38; --aqua: #19C3C9; --aqua-soft: #E3F8F9; --aqua-deep: #0E8E94;
   --orange: #FF7A1A; --orange-deep: #C75200;
@@ -99,6 +100,7 @@ h3 { font-size: 1.25rem; color: var(--navy); }
 /* Credit */
 .credit { background: #06202B; color: #BFD9DD; text-align: center; padding: 1.25rem; font-size: .85rem; }
 .credit p { margin: 0; }
+.credit .ref { margin-top: .6rem; max-width: 60rem; margin-left: auto; margin-right: auto; }
 .credit a { color: var(--aqua); }
 
 /* PDF source (kept off-screen; fixed px sizes so zoom never affects the PDF) */

@@ -1,3 +1,4 @@
+/* Generated with Claude (Anthropic, 2026). Reference: Anthropic. (2026). Claude (Sonnet 5.5 version) [Large language model]. https://claude.ai */
 const skills = [
   { name: "Leadership", type: "Interpersonal", level: "Strong", pct: 85,
     text: "Guiding teams toward shared goals, delegating clearly, and keeping everyone motivated and accountable." },
