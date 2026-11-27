@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joris Daub | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="logo" href="#top">Joris Daub</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="tools">
+      <div class="zoom" role="group" aria-label="Text size">
+        <button type="button" id="zoomOut" aria-label="Zoom out">A&minus;</button>
+        <button type="button" id="zoomReset" aria-label="Reset zoom">100%</button>
+        <button type="button" id="zoomIn" aria-label="Zoom in">A+</button>
+      </div>
+      <button id="download" class="btn" type="button">Resume (PDF)</button>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <p class="kicker">Portfolio</p>
+      <h1>Joris Daub</h1>
+      <p class="lead">Enterprise Technology Integration student at Penn State, building toward a career as a project manager.</p>
+      <div class="cta">
+        <a class="btn" href="#projects">See my work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="band" id="about">
+    <div class="wrap two">
+      <h2>About me</h2>
+      <p class="big">Enterprise Technology Integration student at Penn State who combines hands-on programming in Python, HTML, and JavaScript with a drive to lead teams. I enjoy turning technical goals into clear plans, keeping people aligned, and delivering results. Bilingual in English and French, I communicate comfortably across cultures and am building toward a career in project management.</p>
+    </div>
+  </section>
+
+  <section class="band alt" id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <p class="hint">Filter by type, then select a skill for details.</p>
+      <div class="tabs" role="tablist" aria-label="Skill categories" id="tabs"></div>
+      <div class="skillgrid">
+        <div class="chips" id="chips"></div>
+        <div class="detail" id="detail" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>This portfolio website</h3>
+          <p>A responsive personal site with interactive skills, adjustable zoom, and a one-click PDF resume.</p>
+          <p class="tags">HTML &middot; CSS &middot; JavaScript</p>
+        </article>
+        <article class="card empty"><h3>Project coming soon</h3><p>Space for a class or team project that shows your leadership.</p></article>
+        <article class="card empty"><h3>Project coming soon</h3><p>Space for a Python project, with a short description of the problem it solves.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="education">
+    <div class="wrap two">
+      <h2>Education</h2>
+      <div>
+        <h3>The Pennsylvania State University</h3>
+        <p class="meta">B.S., Enterprise Technology Integration</p>
+        <p>Coursework blends information technology, business processes, and project coordination.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="big">Interested in working together? Reach out.</p>
+      <p><a class="btn" href="mailto:jpd6423@psu.edu">jpd6423@psu.edu</a></p>
+      <p><a class="btn ghost" href="https://www.linkedin.com/in/joris-daub-14373926b" target="_blank" rel="noopener">LinkedIn profile</a></p>
+      <p class="small">State College, PA</p>
+    </div>
+  </section>
+
+  <footer class="credit">
+    <p>This website was designed and written with <a href="https://claude.ai" target="_blank" rel="noopener">Claude</a>, an AI assistant made by <a href="https://www.anthropic.com" target="_blank" rel="noopener">Anthropic</a>.</p>
+  </footer>
+
+  <!-- Off-screen resume used only to generate the PDF -->
+  <div class="pdf-source" aria-hidden="true">
+    <div id="resume">
+      <aside class="r-side">
+        <div class="r-mono">JD</div>
+        <h2>Contact</h2>
+        <ul><li>jpd6423@psu.edu</li><li>linkedin.com/in/joris-daub-14373926b</li><li>State College, PA</li></ul>
+        <h2>Focus</h2>
+        <ul><li>Project management</li><li>Team leadership</li><li>Technology integration</li></ul>
+        <h2>Languages</h2>
+        <ul><li>English</li><li>French</li></ul>
+      </aside>
+      <main class="r-main">
+        <h1>Joris Daub</h1>
+        <p class="r-role">Enterprise Technology Integration major, Penn State</p>
+        <p class="r-goal">Aspiring project manager</p>
+        <h2>Professional summary</h2>
+        <p>Enterprise Technology Integration student at Penn State who combines hands-on programming in Python, HTML, and JavaScript with a drive to lead teams. I enjoy turning technical goals into clear plans, keeping people aligned, and delivering results. Bilingual in English and French, I communicate comfortably across cultures and am building toward a career in project management.</p>
+        <h2>Skills</h2>
+        <div class="r-chips" id="resumeSkills"></div>
+        <h2>Education</h2>
+        <h3>The Pennsylvania State University</h3>
+        <p class="r-meta">B.S., Enterprise Technology Integration</p>
+        <p>Coursework blends information technology, business processes, and project coordination.</p>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
